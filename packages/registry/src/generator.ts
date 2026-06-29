@@ -125,7 +125,7 @@ export async function generateRegistry(
 
   for (const key of chainKeys) {
     const network = networks.find(
-      (n) => n.name.toLowerCase() === key.toLowerCase()
+      (n) => n.key === key.toLowerCase()
     );
     if (!network) {
       console.warn(`Warning: No network config found for "${key}", skipping.`);

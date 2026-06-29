@@ -22,11 +22,11 @@ export const sequencerUptimeABI = [
 
 /**
  * Known L2 Sequencer Uptime Feed addresses.
- * 0 = sequencer is down, 1 = sequencer is up.
+ * 0 = sequencer is up, 1 = sequencer is down.
  */
 export const SEQUENCER_FEEDS: Record<string, string> = {
   arbitrum: '0xFdB631F5EE196F0ed6FAa767959853A9F217697D',
-  optimism: '0x371EADb81CCfF394A160E9f4aCE1F424cC5DceD4',
+  optimism: '0x371eadb81ccff394a160e9f4ace1f424cc5dced4',
   base: '0xBCF85224fc0756B9Fa45aA7892530B47e10b6433',
 };
 
@@ -72,7 +72,7 @@ export async function checkSequencerUptime(
 
     return {
       chain,
-      isUp: answer === 1,
+      isUp: answer === 0,
       rawAnswer: answer,
       updatedAt,
       age: now - updatedAt,

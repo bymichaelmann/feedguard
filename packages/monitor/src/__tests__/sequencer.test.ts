@@ -2,10 +2,10 @@ import { checkSequencerUptime, SequencerStatus, SEQUENCER_FEEDS } from '../seque
 import { ethers } from 'ethers';
 
 describe('checkSequencerUptime', () => {
-  it('returns up status when answer is 1', async () => {
+  it('returns up status when answer is 0', async () => {
     const mockContract = {
       latestRoundData: jest.fn().mockResolvedValue({
-        answer: ethers.BigNumber.from(1),
+        answer: ethers.BigNumber.from(0),
         updatedAt: ethers.BigNumber.from(Math.floor(Date.now() / 1000) - 60),
         roundId: ethers.BigNumber.from(1),
         startedAt: ethers.BigNumber.from(1),
@@ -18,13 +18,13 @@ describe('checkSequencerUptime', () => {
     const result = await checkSequencerUptime(mockProvider, 'arbitrum');
     expect(result.isUp).toBe(true);
     expect(result.chain).toBe('arbitrum');
-    expect(result.rawAnswer).toBe(1);
+    expect(result.rawAnswer).toBe(0);
   });
 
-  it('returns down status when answer is 0', async () => {
+  it('returns down status when answer is 1', async () => {
     const mockContract = {
       latestRoundData: jest.fn().mockResolvedValue({
-        answer: ethers.BigNumber.from(0),
+        answer: ethers.BigNumber.from(1),
         updatedAt: ethers.BigNumber.from(1),
         roundId: ethers.BigNumber.from(1),
         startedAt: ethers.BigNumber.from(1),
