@@ -19,7 +19,7 @@ export const networks: NetworkConfig[] = [
     chainId: 1,
     rpcUrls: ['https://eth.llamarpc.com', 'https://rpc.ankr.com/eth'],
     explorerUrl: 'https://etherscan.io',
-    referenceUrl: 'https://reference-data-directory.vercel.app/feeds-ethereum-mainnet.json',
+    referenceUrl: 'https://reference-data-directory.vercel.app/feeds-mainnet.json',
   },
   {
     name: 'Polygon',
@@ -27,7 +27,7 @@ export const networks: NetworkConfig[] = [
     chainId: 137,
     rpcUrls: ['https://polygon.llamarpc.com', 'https://rpc.ankr.com/polygon'],
     explorerUrl: 'https://polygonscan.com',
-    referenceUrl: 'https://reference-data-directory.vercel.app/feeds-polygon-mainnet.json',
+    referenceUrl: 'https://reference-data-directory.vercel.app/feeds-matic-mainnet.json',
   },
   {
     name: 'Arbitrum',
@@ -35,7 +35,6 @@ export const networks: NetworkConfig[] = [
     chainId: 42161,
     rpcUrls: ['https://arbitrum.llamarpc.com', 'https://rpc.ankr.com/arbitrum'],
     explorerUrl: 'https://arbiscan.io',
-    referenceUrl: 'https://reference-data-directory.vercel.app/feeds-arbitrum-mainnet.json',
   },
   {
     name: 'Avalanche',

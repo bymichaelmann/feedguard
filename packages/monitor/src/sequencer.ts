@@ -26,7 +26,7 @@ export const sequencerUptimeABI = [
  */
 export const SEQUENCER_FEEDS: Record<string, string> = {
   arbitrum: '0xFdB631F5EE196F0ed6FAa767959853A9F217697D',
-  optimism: '0x371eadb81ccff394a160e9f4ace1f424cc5dced4',
+  optimism: '0x371EAD81c9102C9BF4874A9075FFFf170F2Ee389',
   base: '0xBCF85224fc0756B9Fa45aA7892530B47e10b6433',
 };
 
