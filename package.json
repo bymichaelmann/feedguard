@@ -1,7 +1,7 @@
 {
   "name": "feedguard",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "description": "FeedGuard - Chainlink Oracle Integration Safety Toolkit",
   "author": "Michael Mann <michaelmann@disroot.org>",
   "license": "MIT",
