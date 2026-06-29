@@ -1,0 +1,30 @@
+{
+  "name": "@feedguard/registry",
+  "version": "1.0.0",
+  "description": "FeedGuard registry — Chainlink feed reference data generation and on-chain verification",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "feedguard-registry": "dist/index.js"
+  },
+  "author": "Michael Mann <michaelmann@disroot.org>",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@feedguard/core": "workspace:*",
+    "chalk": "^4.1.2",
+    "commander": "^9.5.0",
+    "ethers": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.2"
+  }
+}

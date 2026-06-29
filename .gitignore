@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+out
+target
+artifacts
+cache
+coverage
+.cache
+__pycache__
+.env
+*.log

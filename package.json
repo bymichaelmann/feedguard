@@ -1,0 +1,37 @@
+{
+  "name": "feedguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FeedGuard - Chainlink Oracle Integration Safety Toolkit",
+  "author": "Michael Mann <michaelmann@disroot.org>",
+  "license": "MIT",
+  "bin": {
+    "feedguard": "./dist-bin/feedguard.js"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r build && pnpm build:cli",
+    "build:cli": "tsc -p tsconfig.cli.json",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean && rm -rf dist-bin"
+  },
+  "dependencies": {
+    "@feedguard/core": "workspace:*",
+    "@feedguard/monitor": "workspace:*",
+    "@feedguard/registry": "workspace:*",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^9.5.0",
+    "ethers": "^5.7.2",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.0",
+    "pnpm": "^11.0.0",
+    "turbo": "^1.13.0",
+    "typescript": "^5.3.2"
+  }
+}
